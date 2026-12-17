@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-141051-5855-DivisorSumPlusInputPositiveDensity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "4cb5a989ece324931420902cc05200626c0501bd76de57b8fa65fc621a513824",
+      "source": {
+        "revision": "844dcbf691c8d7a0ba34487c0a4ee3de197694b1",
+        "path": "README.md",
+        "sha256": "8f16d8a5ff9c54be08c7ebc6fc5237aa3c11553cb2189d168d0dc9506031748e",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Section III, printed p. 201 (PDF p. 5), paragraph beginning “I can not prove that the equation”, the parenthetical case about the input plus its sum of divisors.",
+        "prior_credit": "Paul Erdős posed the divisor-sum case in Section III of the cited 1974 paper."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $n$, let $\\sigma(n)=\\sum_{a\\mid n,\\ a\\ge 1} a$ be the sum of all its positive divisors. Define the set of distinct values\n\n$$\nS=\\{n+\\sigma(n)\\mid n\\in\\mathbb{Z}_{>0}\\}.\n$$\n\nDoes $S$ have positive natural density? In other words, does there exist $d\\in\\mathbb{R}$ with $d>0$ such that\n\n$$\n\\lim_{X\\to\\infty}\\frac{|S\\cap\\{1,\\ldots,X\\}|}{X}=d,\n$$\n\nas $X$ runs through the positive integers?",
+          "title": "Positive natural density of the values of a positive integer plus its divisor sum",
+          "value": "The finite value count gives researchers a reproducible way to compute the proportion at a given cutoff. The proposition supplies a formal target for verifying convergence to a strictly positive limit."
+        },
+        "zh": {
+          "statement": "对正整数 $n$，令 $\\sigma(n)=\\sum_{a\\mid n,\\ a\\ge 1} a$ 为 $n$ 的所有正因子之和。令\n\n$$\nS=\\{n+\\sigma(n)\\mid n\\in\\mathbb{Z}_{>0}\\}\n$$\n\n为所得值的集合。$S$ 是否具有正自然密度？也就是说，当 $X$ 沿正整数趋于无穷时，是否存在 $d\\in\\mathbb{R}$ 且 $d>0$，使得\n\n$$\n\\lim_{X\\to\\infty}\\frac{|S\\cap\\{1,\\ldots,X\\}|}{X}=d\n$$\n\n成立？",
+          "title": "正整数与其因子和之和的值集是否具有正自然密度",
+          "value": "研究者可以用这个有限值集计数复现给定上界处的比例。该命题为验证比例收敛到严格为正的极限提供了形式化目标。"
+        }
+      }
+    }
+  }
 }
